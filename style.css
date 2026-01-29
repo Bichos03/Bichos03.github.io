@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #000000;
+    padding: 50px;
+}
+h1 {
+    color: #14a31b;
+    font-size: 36px;
+}
+
+h2 {
+    font-size: 36px;
+    color: rgb(13, 175, 21);
+}
+
+h3 {
+
+   font-size: 36px;
+   color: rgb(13, 175, 21);
+
+}
+
+p {
+    color: #b10e0e;
+    font-size: 18px;
+}
